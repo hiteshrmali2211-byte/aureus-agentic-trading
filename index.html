@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.svg" />
+    <meta name="theme-color" content="#0b0f19" />
+    <title>Aureus XAU/USD Quant Algo Studio</title>
+    <meta name="description" content="Autonomous Gold (XAUUSD) algorithmic scalping intelligence engine, HFT strategy research, MQL5 EA generation, and Reinforcement Learning quant studio." />
+    <meta property="og:title" content="Aureus XAU/USD Quant Algo Studio" />
+    <meta property="og:description" content="Autonomous Gold (XAUUSD) algorithmic scalping intelligence engine, HFT strategy research, MQL5 EA generation, and Reinforcement Learning quant studio." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('aureus_theme_mode_v1');
+          var mode = (t === 'dark' || t === 'light' || t === 'current') ? t : 'current';
+          var root = document.documentElement;
+          root.setAttribute('data-theme', mode);
+          root.classList.add('theme-' + mode);
+          if (mode === 'light') {
+            root.classList.remove('dark');
+            root.style.colorScheme = 'light';
+          } else {
+            root.classList.add('dark');
+            root.style.colorScheme = 'dark';
+          }
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', mode === 'dark' ? '#000000' : mode === 'light' ? '#f1f5f9' : '#0b0f19');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

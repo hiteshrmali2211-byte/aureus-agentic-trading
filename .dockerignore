@@ -1,0 +1,12 @@
+node_modules
+dist
+data
+.git
+.env
+.env.*
+!.env.example
+.playwright-cli
+.aistudio
+*.png
+*.log
+npm-debug.log*

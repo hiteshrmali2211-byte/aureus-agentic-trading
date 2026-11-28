@@ -1,0 +1,24 @@
+services:
+  aureus-quant:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: aureus-quant-terminal-v4
+    ports:
+      - "127.0.0.1:3001:3000"
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      APP_BASE_URL: http://localhost:3001
+      SQLITE_DB_PATH: /app/data/aureus.db
+      BROKER_VAULT_ENCRYPTION_KEY: ${BROKER_VAULT_ENCRYPTION_KEY:-}
+      FLATTRADE_WS_URL: ${FLATTRADE_WS_URL:-wss://piconnect.flattrade.in/PiConnectWSAPI/}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      RESEND_API_KEY: ${RESEND_API_KEY:-}
+      EMAIL_FROM: ${EMAIL_FROM:-Aureus Quant <onboarding@resend.dev>}
+    volumes:
+      - aureus_v4_sqlite_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  aureus_v4_sqlite_data:

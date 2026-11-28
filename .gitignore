@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+build/
+dist/
+coverage/
+
+# Environment variables and secrets
+.env*
+!.env.example
+
+# Local databases
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Local data and credentials
+/data/
+secrets/
+credentials/
+*.pem
+*.key
+
+# Logs
+*.log
+logs/
+
+# Cache
+.cache/
+.vite/
+
+# macOS
+.DS_Store
+# Google AI Studio local configuration
+.aistudio/
+
+# Sensitive screenshots
+broker_settings_modal.png
+otp_step_screen.png
+# Imported AI Studio content
+public/assets/aistudio/
+# Local screenshot archive
+/public/aureus_uiux_screenshots.zip
